@@ -1,6 +1,6 @@
 # D8 — Cognitive Replication Engine (CRE)
 
-**Research starter v0.3.0 | 2026-12-29**
+**Research starter v0.4.0 | 2026-12-29**
 
 A public research module exploring how a voluntarily provided interview can be organized into an evidence-linked, testable behavioral model. The aim is reproducible measurement of response similarity—not a claim to replicate consciousness or literally become the person.
 
@@ -26,8 +26,10 @@ The included profile is wholly fictional. User profiles are never intended for t
 
 See [benchmark protocol](benchmark_protocol.md) and [prospective pilot](prospective_pilot.md) for prediction commitments, scoring, and the distinction between prediction and independent advisory modes. A methodological precedent is Park et al., *Generative Agent Simulations of 1,000 People* (2024), https://arxiv.org/abs/2411.10109. Their normalized survey-response results are not a measure of general intelligence replication.
 
+The [profile-free heuristic](heuristic_baseline.md) provides a transparent non-personal comparison alongside uniform choice, with the limitations described there.
+
 ## Status
-Fourteen software unit tests pass locally. No completed human behavioral trials or validated fidelity scores are reported here. No voice cloning, calling, external action, identity verification or production security is implemented here.
+Eighteen software unit tests pass locally. No completed human behavioral trials or validated fidelity scores are reported here. No voice cloning, calling, external action, identity verification or production security is implemented here.
 
 ## Contributing
 Contributions are welcome: synthetic scenarios, validation improvements, leakage tests, benchmark design, uncertainty calibration and replication studies. Do not commit real interview records, authentication secrets, voiceprints, autobiographical data or employer/customer records. Keep personal data outside the public repository. Before opening a PR, run the tests and check all staged files and commit history for private data. Use synthetic examples only.
