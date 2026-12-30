@@ -6,7 +6,7 @@ Duplic8 explores how a person can understand, manage, and choose what to share a
 
 ## Status
 
-**Early interface prototype; consent research proposed.** A private interactive prototype exists. This public repository contains project documentation, not the application source or a runnable release.
+**Early interface prototype; consent research proposed.** A private interactive prototype exists. This public repository contains project documentation and a limited runnable research module, not the private application source or a production-ready release.
 
 Prototype interactions and simulated outcomes do not establish production-ready identity verification, enforceable permissions, portability, or real integrations. A targeted source review informed this status update; a full runtime and security assessment remains outstanding.
 
@@ -39,11 +39,12 @@ A proposed study will compare natural-language consent instructions, structured 
 | [Publication boundaries](docs/publication-boundaries.md) | What stays public and what stays private |
 | [Designs](designs/README.md) | Public design-material scope |
 | [Research](research/README.md) | Proposed consent evaluation |
+| [D8 Cognitive Replication Engine](research/cognitive-replication/README.md) | MIT-licensed behavioral modeling research starter and synthetic tests |
 | [Prototypes](prototypes/README.md) | Prototype status and verification boundaries |
 
 ## Getting started
 
-Read the project brief and roadmap. There is no public application package to install from this repository. Reviewed synthetic research materials may be added as the study progresses.
+Read the project brief and roadmap. There is no public application package to install from this repository. The [D8 research module](research/cognitive-replication/README.md) runs locally with Python and uses only fictional example data.
 
 ## Feedback
 
@@ -51,4 +52,4 @@ Useful feedback includes concrete portability problems, confusing sharing decisi
 
 ## Visibility and licensing
 
-This repository is a public showcase. Implementation and sensitive project material remain private. A folder name or ignore rule does not make committed information private. No open-source license has been selected.
+This repository is a public showcase. Implementation and sensitive project material remain private. A folder name or ignore rule does not make committed information private. The license for the new D8 Cognitive Replication Engine research module is [MIT](research/cognitive-replication/LICENSE); all other repository materials retain their existing licensing status.
