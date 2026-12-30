@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "privacy": {"classification": "synthetic"},
+  "observations": [
+    {"id":"S01","question":"How do you choose between two household tasks?","answer":"I start with whichever has the closest deadline.","kind":"synthetic","sensitive":false},
+    {"id":"S02","question":"How do you organize a weekend trip?","answer":"I prefer a loose itinerary with one planned stop each day.","kind":"synthetic","sensitive":false}
+  ],
+  "hypotheses": [
+    {"id":"SH01","claim":"May prioritize deadlines when choosing household tasks.","layer":"planning","evidence":["S01"],"status":"provisional"},
+    {"id":"SH02","claim":"May favor some scheduling flexibility for weekend travel.","layer":"planning","evidence":["S02"],"status":"provisional"}
+  ],
+  "evaluation": {"completed_blind_trials":0,"fidelity_score":null}
+}
